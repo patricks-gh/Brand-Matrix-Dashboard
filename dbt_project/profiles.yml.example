@@ -1,0 +1,7 @@
+brand_matrix_profile:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: [directory to your duckdb database]
+      threads: 1

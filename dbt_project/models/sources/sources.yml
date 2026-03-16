@@ -1,0 +1,7 @@
+version: 2
+
+sources:
+  - name: gsheets
+    schema: main
+    tables:
+      - name: raw_product_list 

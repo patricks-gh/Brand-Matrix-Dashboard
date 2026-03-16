@@ -1,0 +1,24 @@
+# Pipeline Configuration (non-sensitive settings)
+
+pipeline:
+  name: "brand_matrix"
+  version: "1.0.0"
+
+extract:
+  batch_size: 1000
+  retry_attempts: 3
+  timeout_seconds: 30
+
+transform:
+  dbt:
+    models:
+      staging:
+        materialized: "view"
+      intermediate:
+        materialized: "view"
+      marts:
+        materialized: "table"
+
+data_quality:
+  enabled: true
+  fail_on_error: false
