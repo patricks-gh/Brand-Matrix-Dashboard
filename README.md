@@ -29,6 +29,13 @@
 
 What started as a simple list of skincare products has been re-architected into a fully automated analytics mechanism. Instead of manually sifting through rows of spreadsheet data, key persons now have a live, interactive dashboard that answers critical business questions instantly.
 
+
+<div align="center">
+  <img src="assets/page_1.png" alt="Brand Matrix Dashboard - View 1" width="100%" />
+  <br><br>
+  <img src="assets/page_2.png" alt="Brand Matrix Dashboard - View 2" width="100%" />
+</div>
+
 <hr>
 
 ## 2. Business Impact
